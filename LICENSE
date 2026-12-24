@@ -11,7 +11,7 @@ to modify this software are granted; and 4) no rights to assign this license are
 the NYU Office of Industrial Liaison at +1 (212) 263-8178 for commercial licensing opportunities, or for further
 distribution, modification or license rights.
 
-Created by Hai Yang and Josepeh Y.J. Chow. 
+Created by Hai Yang and Joseph Y.J. Chow. 
  
 IN NO EVENT SHALL NYU, OR THEIR EMPLOYEES, OFFICERS, AGENTS OR TRUSTEES 
 ("COLLECTIVELY "NYU PARTIES") BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL,
@@ -27,5 +27,5 @@ OR COMPLETENESS OF THE SOFTWARE. THE SOFTWARE AND ACCOMPANYING DOCUMENTATION,
 IF ANY, PROVIDED HEREUNDER IS PROVIDED COMPLETELY "AS IS". NYU HAS NO OBLIGATION TO PROVIDE
 FURTHER DOCUMENTATION, MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS. 
 
-If you use this resource, cite: 
-
+If you use this resource, cite:
+Yang, H., Wong, E., Davis, H., & Chow, J.Y.J., 2024. A co-simulation system that integrates MATSim with a set of external fleet simulations. Simulation Modelling Practice and Theory 134, 102957. https://doi.org/10.1016/j.simpat.2024.102957
